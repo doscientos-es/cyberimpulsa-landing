@@ -4,6 +4,7 @@ import Button from "~/components/ui/Button.astro";
 import { branding } from "~/config/branding";
 import MainLayout from "~/layouts/MainLayout.astro";
 
+import arnauPhoto from "~/assets/media/team/arnau.webp";
 import joelPhoto from "~/assets/media/team/joel.webp";
 import patriciaPhoto from "~/assets/media/team/patricia.webp";
 import rafaPhoto from "~/assets/media/team/rafa.webp";
@@ -16,6 +17,14 @@ const team = [
       "Responsable de la estrategia y la relación con los clientes. Especialista en captación B2B para empresas tecnológicas.",
     linkedin: "https://www.linkedin.com/in/rafa-de-la-vega-1203a326b/",
     photo: rafaPhoto,
+  },
+  {
+    name: "Arnau Briet",
+    role: "CTO",
+    description:
+      "Encargado del desarrollo de landings y de las automatizaciones con IA para nuestros clientes.",
+    linkedin: null,
+    photo: arnauPhoto,
   },
   {
     name: "Patricia Martínez",
@@ -85,7 +94,10 @@ const team = [
       >
         Nuestro Equipo
       </h2>
-      <div class="grid md:grid-cols-3 gap-8" data-stagger="120">
+      <div
+        class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8"
+        data-stagger="120"
+      >
         {
           team.map((member) => (
             <div
