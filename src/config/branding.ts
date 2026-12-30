@@ -8,7 +8,8 @@ export const branding = {
 
 	// Contacto
 	contact: {
-		calendlyUrl: "https://calendly.com/cyberimpulsa/llamada",
+		// URL de agendado (widget de reserva de GoHighLevel / LeadConnector)
+		calendlyUrl: "https://api.leadconnectorhq.com/widget/booking/GeWhgpsT5ktwCasQDbdn",
 		phones: [
 			{ number: "34633857457", display: "+34 633 857 457" },
 			{ number: "376332902", display: "+376 332 902" },
